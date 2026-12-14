@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Support Copilot · Agent console</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <rect width="30" height="30" rx="8" fill="#5148ff"/>
+        <path d="M15 7v16M7 15h16M10 10l10 10m0-10L10 20" stroke="white" stroke-width="2.3" stroke-linecap="round"/>
+      </svg>
+      <b>Support Copilot</b><span>Agent console</span>
+    </div>
+    <div class="environment">
+      <span class="chip blue">Python</span><span class="chip blue">Mock MCP</span>
+      <span class="chip blue">Local policy</span><span id="mode">Loading demo…</span>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <h2>Test cases</h2>
+      <div class="sub">4 acceptance scenarios</div>
+      <nav id="cases" aria-label="Acceptance scenarios"></nav>
+      <details id="more"><summary>More scenarios (3)</summary>
+        <nav id="extra" aria-label="Additional scenarios"></nav>
+      </details>
+    </aside>
+    <section class="conversation" aria-label="Customer conversation">
+      <div id="subject"></div>
+      <div id="thread" aria-live="polite">Running the demo…</div>
+      <form>
+        <div class="composer">
+          <textarea rows="1" aria-label="Reply to customer" required maxlength="1200" disabled></textarea>
+          <button disabled>Send</button>
+        </div>
+        <small>Demo only · Replies stay in this tab</small>
+      </form>
+    </section>
+    <section id="trace" aria-label="Agent run"></section>
+  </main>
+</body>
+</html>
